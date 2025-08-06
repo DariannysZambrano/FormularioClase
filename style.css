@@ -1,0 +1,15 @@
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(220, 165, 231);
+}
+
+.tarjeta{
+    border: 2px solid rgb(65, 1, 78);
+    border-radius: 10px;
+    text-align: center;
+    width: 500px;
+    
+}
